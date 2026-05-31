@@ -116,7 +116,7 @@ function checkCollision() {
     return false;
 }
 
-//BRO REWRITE EVERYTHING AFTER THIS ---------
+//-----------------------
 function showGameOver() {
   ctx.fillStyle = "rgba(0, 0, 0, 0.6)";
   ctx.fillRect(0, 0, canvas.width, canvas.height);
